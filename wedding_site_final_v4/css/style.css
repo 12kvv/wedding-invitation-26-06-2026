@@ -1,0 +1,323 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+line-height:1.6;
+color:#333;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+position:relative;
+overflow:hidden;
+}
+
+.hero-bg{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url('../assets/bouquet.jpg') center/cover no-repeat;
+filter:blur(7px);
+transform:scale(1.1);
+}
+
+.hero::after{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:800px;
+padding:20px;
+}
+
+.hero-text{
+font-size:18px;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:12px 28px;
+background:white;
+color:#333;
+text-decoration:none;
+border-radius:30px;
+font-weight:500;
+transition:all 0.3s ease;
+}
+
+.btn:hover{
+background:#f0f0f0;
+transform:scale(1.05);
+}
+
+
+/* SCHEDULE */
+
+.schedule{
+position:relative;
+color:white;
+padding:0;
+margin:0;
+width:100%;
+}
+
+.schedule-bg{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url('../assets/sparklers.jpg') center/cover no-repeat;
+background-size:cover;
+background-attachment:fixed;
+filter:brightness(0.6);
+z-index:0;
+}
+
+.schedule-content{
+position:relative;
+z-index:2;
+width:100%;
+}
+
+.schedule-top{
+padding:80px 20px;
+max-width:1200px;
+margin:0 auto;
+text-align:center;
+}
+
+.schedule-intro{
+font-size:16px;
+line-height:1.8;
+color:white;
+text-shadow:0 2px 4px rgba(0,0,0,0.3);
+}
+
+
+/* SCHEDULE CARDS */
+
+.schedule-cards{
+padding:40px 20px 100px 20px;
+max-width:1200px;
+margin:0 auto;
+display:flex;
+gap:40px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.day-card{
+background:rgba(255,255,255,0.95);
+color:#333;
+max-width:450px;
+padding:35px;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.day-card h2{
+font-family:'Playfair Display',serif;
+margin-bottom:10px;
+font-size:24px;
+color:#b04c6a;
+}
+
+.date-label{
+font-size:14px;
+color:#b04c6a;
+font-weight:600;
+margin-bottom:15px;
+}
+
+.time{
+font-weight:600;
+margin-top:15px;
+color:#b04c6a;
+}
+
+.place{
+margin-top:10px;
+font-weight:500;
+}
+
+.map-link{
+display:inline-block;
+margin-top:15px;
+padding:10px 20px;
+background:#b04c6a;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-size:14px;
+font-weight:600;
+transition:all 0.3s ease;
+}
+
+.map-link:hover{
+background:#9a3d56;
+transform:translateY(-2px);
+box-shadow:0 5px 15px rgba(176, 76, 106, 0.3);
+}
+
+
+/* DRESS */
+
+.section{
+padding:80px 20px;
+max-width:900px;
+margin:auto;
+text-align:center;
+}
+
+.dress{
+background:#fafafa;
+}
+
+.dress h2{
+font-family:'Playfair Display',serif;
+font-size:36px;
+margin-bottom:20px;
+color:#b04c6a;
+}
+
+.palette{
+margin-top:30px;
+max-width:100%;
+border-radius:10px;
+}
+
+
+/* FOOTER */
+
+footer{
+padding:60px 40px;
+text-align:center;
+background:linear-gradient(135deg, #b04c6a 0%, #9a3d56 100%);
+color:white;
+}
+
+.footer-message{
+font-size:18px;
+font-weight:500;
+margin-bottom:40px;
+}
+
+.footer-countdown{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+padding:35px;
+border-radius:16px;
+border:1px solid rgba(255,255,255,0.3);
+max-width:600px;
+margin:0 auto;
+}
+
+.countdown-title{
+font-family:'Playfair Display',serif;
+font-size:20px;
+color:white;
+margin-bottom:25px;
+font-weight:700;
+}
+
+.countdown-timer{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.countdown-item{
+display:flex;
+flex-direction:column;
+align-items:center;
+min-width:70px;
+}
+
+.countdown-value{
+font-size:36px;
+font-weight:700;
+color:white;
+line-height:1;
+}
+
+.countdown-label{
+font-size:12px;
+color:rgba(255,255,255,0.8);
+margin-top:8px;
+text-transform:uppercase;
+font-weight:600;
+}
+
+
+@media (max-width:768px){
+
+.hero-text{
+font-size:16px;
+}
+
+.schedule-cards{
+flex-direction:column;
+align-items:center;
+padding:40px 20px 60px 20px;
+}
+
+.day-card{
+width:100%;
+max-width:450px;
+}
+
+.schedule-bg{
+background-attachment:scroll;
+}
+
+footer{
+padding:40px 20px;
+}
+
+.footer-countdown{
+padding:25px;
+}
+
+.countdown-timer{
+gap:15px;
+}
+
+.countdown-item{
+min-width:60px;
+}
+
+.countdown-value{
+font-size:28px;
+}
+
+}
